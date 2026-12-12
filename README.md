@@ -14,5 +14,3 @@ answer, it says it does not know.
     ollama pull nomic-embed-text
     ollama pull qwen3.5:4b
     python agent.py
-
-Output screenshots are in `screenshots/`.
